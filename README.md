@@ -129,6 +129,7 @@ Consolidated registry of 112 generative AI tools, agentic development frameworks
 | 110 | Udio | Udio | Audio & Music Generation | Text prompts, Custom lyrics, Audio seeds | Studio-Grade MP3/WAV, Stem Tracks | https://www.udio.com | Freemium with Paid (Daily credits + subscriptions) | High-fidelity music production model excelling in realistic vocal harmonization, complex song sections, and mastering. |
 | 111 | OpenClaw | Open Source | Agentic Platforms & Orchestration | Text, Shell Commands, Web APIs | Automated Workflows, Shell Scripts | https://github.com/openclaw/openclaw | Open Source (Community License) | Lightweight self-hosted personal automation agent executing local terminal scripts and web tasks securely. |
 | 112 | Hermes Agent | Nous Research | Agentic Platforms & Orchestration | Text, Messaging Protocols, Files | Automated Task Workflows, API Actions | https://github.com/NousResearch/Hermes-3 | Open Source (Apache 2.0) | Steerable open-weights agent model fine-tuned for tool execution, JSON mode, and long-horizon function calling. |
+| 113 | LobbyClip | jimmysenior | AI Video Generation & Editing | Two photos of friends, couples or pets | 1–15-second MP4 video, 480p or 720p | https://www.lobbyclip.com/ | Paid, one-time ($4.99 480p / $8.99 720p) | Hotel Lobby-style duo clips; separate free PNG layout preview; limited one-lifetime-trial eligibility, no subscription |
 
 ---
 
