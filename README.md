@@ -2,12 +2,12 @@
 
 ![logo-transparent.png](res/logo-transparent.png)
 
-Consolidated registry of 112 generative AI tools, agentic development frameworks, coding environments, foundation models, and media synthesis platforms.
+Consolidated registry of 113 generative AI tools, agentic development frameworks, coding environments, foundation models, and media synthesis platforms.
 
 | Metric | Count |
 | :--- | :--- |
-| **Total Registered Tools** | 112 |
-| **Freemium / Paid Tier** | 79 |
+| **Total Registered Tools** | 113 |
+| **Freemium / Paid Tier** | 80 |
 | **Open Source** | 15 |
 | **Free / Lab / Enterprise Service** | 18 |
 
@@ -129,6 +129,7 @@ Consolidated registry of 112 generative AI tools, agentic development frameworks
 | 110 | Udio | Udio | Audio & Music Generation | Text prompts, Custom lyrics, Audio seeds | Studio-Grade MP3/WAV, Stem Tracks | https://www.udio.com | Freemium with Paid (Daily credits + subscriptions) | High-fidelity music production model excelling in realistic vocal harmonization, complex song sections, and mastering. |
 | 111 | OpenClaw | Open Source | Agentic Platforms & Orchestration | Text, Shell Commands, Web APIs | Automated Workflows, Shell Scripts | https://github.com/openclaw/openclaw | Open Source (Community License) | Lightweight self-hosted personal automation agent executing local terminal scripts and web tasks securely. |
 | 112 | Hermes Agent | Nous Research | Agentic Platforms & Orchestration | Text, Messaging Protocols, Files | Automated Task Workflows, API Actions | https://github.com/NousResearch/Hermes-3 | Open Source (Apache 2.0) | Steerable open-weights agent model fine-tuned for tool execution, JSON mode, and long-horizon function calling. |
+| 113 | GenPlenty | GenPlenty | AI Avatars & Video Synthesis | Text prompts, Still images | Video clips, Images | https://genplenty.com/ | Paid subscription with credits | Generate a first frame and animate it with a motion prompt. Preview credit usage before rendering. |
 
 ---
 
